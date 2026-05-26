@@ -1,0 +1,33 @@
+
+.caja{
+    background-color: aqua;
+    color: chocolate;
+    font-size: 30px;
+    width: 40%;
+    margin: 20px;
+    text-align: center;
+    border-radius: 40px;
+}
+
+button{
+    width: 200px;
+    height: 50px;
+    text-align: center;
+    font-size: 35px;
+    background-color: gold;
+    color: darkviolet;
+    border-radius: 30px;
+    cursor: wait;
+}
+
+.ocultar{
+    display: none;
+}
+
+body{
+    display:flex;
+    justify-self: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0px;    
+}

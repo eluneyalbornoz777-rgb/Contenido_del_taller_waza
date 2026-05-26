@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejer1 Javita</title>
+    <link rel="stylesheet" href="wachin.css">
+</head>
+
+<body>
+    <div class="caja">
+        <h1>JAVA SCRIPT ANASHE</h1>
+        <p id="mipene">JavaScript (JS) es el lenguaje de programación principal de la web. Se utiliza principalmente
+            para dotar a
+            las páginas y aplicaciones web de interactividad, dinamismo y funcionalidad.</p>
+
+        <button onclick="verificarPassword()">MOSTRAR</button>
+        <button onclick="ocultarTexto()">OCULTAR</button>
+        
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script>
+    
+        function ocultarTexto() {
+            const mipene = document.getElementById("mipene");
+            mipene.style.display = "none"
+        }
+        function verificarPassword() {
+            const claveCorrecta = "pichi";
+            let intentoUsuario = prompt("Por favor, introduce la contraseña:");
+            if (intentoUsuario === claveCorrecta) {
+                document.getElementById("mipene").style.display = "block";
+                alert("Contraseña correcta.");
+            } else {
+                alert("Contraseña incorrecta. Acceso denegado.");
+            }
+        }
+
+    </script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>

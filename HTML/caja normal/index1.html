@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLEXBOX</title>
+    <style>
+        .titulo{
+            color: darkslategray;
+            background-color: firebrick;
+        }
+
+        .caja1{
+            display:flex;
+            justify-content:center;
+            background-color: peru;
+            align-items: center;
+            width: 300px;
+            height: 300px;
+        }
+
+        .caja2{
+            display: flex;
+            background-color: darkturquoise;
+            /* hotizontal el justify strart=izquierda end= derecha*/
+            justify-content: flex-end;
+            /* vertical el align-items start= arriba end=abajo */
+            align-items: flex-start;
+            width: 400px;
+            height: 400px;
+        }
+
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0%;
+            padding: 0%;
+            flex-direction: column;
+        }
+
+        .espacio{
+            margin: 30px;
+            padding: 30px;
+        }
+
+
+        .logi1{
+            display:flex;
+            justify-content:center;
+            background-color: rgb(179, 23, 23);
+            align-items: center;
+            width: 900px;
+            height: 900px;
+        }
+
+        .logi2{
+            display:flex;
+            justify-content:flex-end;
+            background-color: rgb(37, 192, 184);
+            align-items: flex-start;
+            width: 300px;
+            height: 300px;
+        }
+
+        .logi3{
+            display:flex;
+            justify-content:center;
+            background-color: rgb(37, 192, 184);
+            align-items: center;
+            width: 300px;
+            height: 300px;
+        }
+
+        .logi4{
+            display:flex;
+            justify-content:flex-start;
+            background-color: rgb(37, 192, 184);
+            align-items: flex-end;
+            width: 300px;
+            height: 300px;
+        }
+
+
+    </style>
+
+</head>
+<body style="background-color: crimson;" >
+
+    <div class="caja2">
+
+        <div class="caja1">
+
+            <h1>WAZAAA</h1>
+
+        </div>
+
+    </div>
+
+    <div style="background-color: gold;" class="espacio">
+        
+    <h1>HTML</h1>
+    <p>HTML (HyperText Markup Language, o Lenguaje de Marcado de Hipertexto) es el código estándar utilizado para estructurar y desplegar páginas web y sus contenidos. Define la estructura básica (títulos, párrafos, imágenes, enlaces) mediante etiquetas que los navegadores interpretan para mostrar el sitio. Es la base de toda página web</p>
+    
+    </div>
+
+    <div class="logi1">
+        <div class="logi2"></div>
+        <div class="logi3"></div>
+        <div class="logi4"></div>
+    </div>
+
+
+</body>
+</html>
